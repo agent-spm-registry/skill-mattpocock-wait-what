@@ -1,0 +1,13 @@
+name: "wait-what"
+scope: "@mattpocock"
+version: "1.0.0"
+description: "Stop. That last message did not land: re-pitch it."
+license: "MIT"
+author: "mattpocock"
+entry: "SKILL.md"
+upstream:
+  repo: "mattpocock/skills"
+  branch: "main"
+  path: "skills/productivity/wait-what"
+  commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+  url: "https://github.com/mattpocock/skills/tree/main/skills/productivity/wait-what"
